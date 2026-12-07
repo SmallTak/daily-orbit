@@ -12,7 +12,7 @@
 - **Devpost 页面:** https://redditgameofday2026.devpost.com/
 - **应用链接(待上传后填写):** https://developers.reddit.com/apps/daily-orbit
 - **演示帖链接(待发帖后填写):** (测试 subreddit 的公开帖子链接)
-- **GitHub 仓库(待推送后填写):** (仓库链接)
+- **GitHub 仓库:** https://github.com/SmallTak/daily-orbit
 
 ## 粘贴到 Devpost 的项目描述(英文)
 
