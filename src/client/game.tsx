@@ -367,7 +367,7 @@ export const App = () => {
       const elapsed = now - start;
       // 采样点每 1/60 秒一个,按真实时间播放
       const idx = Math.min(total - 1, Math.floor(elapsed / (1000 / 60)));
-      setProbePos(result.points[idx]);
+      setProbePos(result.points[idx] ?? level.pad);
       if (idx < total - 1) {
         animRef.current = requestAnimationFrame(step);
       } else {

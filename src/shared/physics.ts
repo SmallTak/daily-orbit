@@ -189,7 +189,7 @@ export const solveLevel = (
   if (candidates.length === 0) return null;
   // 选容错最大、力度最温和的解
   candidates.sort((a, b) => b.margin - a.margin || a.power - b.power);
-  return candidates[0];
+  return candidates[0] ?? null;
 };
 
 // 直线射击检测:从发射台朝跃迁门直线飞行是否会命中.
@@ -245,7 +245,7 @@ const buildCandidate = (date: string, dayNumber: number, salt: number): Level =>
     break;
   }
   // 星尘碎片:放在某颗行星的背面附近,作为高风险加分项
-  const anchor = planets[Math.floor(rnd() * planets.length)];
+  const anchor = planets[Math.floor(rnd() * planets.length)] ?? { x: pad.x, y: pad.y, r: 0 };
   const a = randRange(rnd, 0, Math.PI * 2);
   const shard = {
     x: Math.min(Math.max(anchor.x + Math.cos(a) * (anchor.r + 70), 60), 960),

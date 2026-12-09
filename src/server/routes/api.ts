@@ -28,7 +28,7 @@ const readStats = async (date: string): Promise<DayStats> => {
     redis.get(`${statsKey(date)}:d2`),
     redis.get(`${statsKey(date)}:d3`),
   ]);
-  const n = (v: string | null) => (v ? parseInt(v, 10) : 0);
+  const n = (v: string | null | undefined) => (v ? parseInt(v, 10) : 0);
   return {
     solvers: n(solvers),
     distribution: [
